@@ -112,19 +112,37 @@ h1 {
   border-color: var(--accent);
 }
 
-.projects {
-  margin-top: 3.5rem;
+.projects,
+.contact {
+  margin-top: 3rem;
   padding-top: 2rem;
   border-top: 1px solid var(--border);
 }
 
-.projects h2 {
+.projects h2,
+.contact h2 {
   margin: 0 0 1rem;
   font-size: 0.8rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--muted);
+}
+
+.contact-email {
+  margin: 0;
+  font-size: 0.975rem;
+}
+
+.contact-email a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--muted);
+}
+
+.contact-email a:hover {
+  text-decoration-color: var(--text);
 }
 
 .project-list {
